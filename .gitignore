@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build outputs
+server/dist/
+client/dist/
+server/public/
+
+# Deployment artifacts
+*.zip
+temp_deploy/
+deploy*/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.demo
+
+# Vite
+client/.vite/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+
+# Local Data
+server/data/*.json

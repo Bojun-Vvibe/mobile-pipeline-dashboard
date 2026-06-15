@@ -1,0 +1,1072 @@
+{
+  "items": [
+    {
+      "id": "64378-1769953928736",
+      "name": "[QE][Android] Daily Maestro UI Test",
+      "definitionId": "64378"
+    },
+    {
+      "id": "64401-1769954083219",
+      "name": "[QE][iOS] Daily Maestro UI Test",
+      "definitionId": "64401"
+    },
+    {
+      "id": "65011-1769954157528",
+      "name": "[QE][Android] Daily UI Flaky Detection",
+      "definitionId": "65011"
+    },
+    {
+      "id": "65905-1769954169057",
+      "name": "[QE][Android] Daily UT Coverage",
+      "definitionId": "65905"
+    },
+    {
+      "id": "62255-1769954182611",
+      "name": "[QE][iOS] Daily UT Coverage",
+      "definitionId": "62255"
+    },
+    {
+      "id": "64518-1769954198273",
+      "name": "[QE][iOS] Daily UT Flaky Detection",
+      "definitionId": "64518"
+    },
+    {
+      "id": "59514-1769954247233",
+      "name": "[QE][Android] Lab Perf Test",
+      "definitionId": "59514"
+    },
+    {
+      "id": "59515-1769954258948",
+      "name": "[QE][iOS] Lab Perf Test",
+      "definitionId": "59515"
+    },
+    {
+      "id": "62896-1769954271433",
+      "name": "[QE][Android] HeadSpin Perf Test",
+      "definitionId": "62896"
+    },
+    {
+      "id": "62737-1769954286031",
+      "name": "[QE][iOS] HeadSpin Perf Test",
+      "definitionId": "62737"
+    },
+    {
+      "id": "57811-1769954307930",
+      "name": "[QE][Android] Snapshot Test",
+      "definitionId": "57811"
+    },
+    {
+      "id": "50436-1770542093240",
+      "name": "[CI] Android PR Efficiency ⚡️",
+      "definitionId": "50436",
+      "cardType": "efficiency"
+    },
+    {
+      "id": "ios-build-validation.yml-1771040964374",
+      "name": "🍎 [CI] iOS PR EF ⚡️",
+      "definitionId": "ios-build-validation.yml",
+      "source": "github",
+      "orgUrl": "https://github.com/contoso-mobile",
+      "project": "app-ios",
+      "cardType": "efficiency"
+    },
+    {
+      "id": "ios-maestro-pr-test.yml-1771041086423",
+      "name": "🍎 [CI] iOS PR Maestro PR EF ⚡️",
+      "definitionId": "ios-maestro-pr-test.yml",
+      "source": "github",
+      "orgUrl": "https://github.com/contoso-mobile",
+      "project": "app-ios",
+      "cardType": "efficiency"
+    },
+    {
+      "id": "ios-build-validation.yml-1771138890520",
+      "name": "[CI] iOS PR 🍎",
+      "definitionId": "ios-build-validation.yml",
+      "source": "github",
+      "orgUrl": "https://github.com/contoso-mobile",
+      "project": "app-ios",
+      "cardType": "standard"
+    },
+    {
+      "id": "ios-maestro-pr-test.yml-1771139167173",
+      "name": "[CI] iOS Maestro PR Test 🍎",
+      "definitionId": "ios-maestro-pr-test.yml",
+      "source": "github",
+      "orgUrl": "https://github.com/contoso-mobile",
+      "project": "app-ios",
+      "cardType": "standard",
+      "alerts": [
+        {
+          "type": "new-failure",
+          "threshold": 1,
+          "webhookUrl": "11",
+          "branch": "main",
+          "cooldownHours": 1,
+          "primaryOwner": "demo-owner@sample.dev",
+          "backupOwner": "demo-owner@sample.dev",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "50207-1771220242624",
+      "name": "[CD] iOS App Center Distribute",
+      "definitionId": "50207",
+      "source": "ado",
+      "cardType": "efficiency"
+    },
+    {
+      "id": "50207-1771220267754",
+      "name": "[CD] iOS AppCenter Distribute",
+      "definitionId": "50207",
+      "source": "ado",
+      "cardType": "standard",
+      "alerts": [
+        {
+          "type": "queue-duration",
+          "threshold": 1,
+          "webhookUrl": "1",
+          "branch": "all",
+          "cooldownHours": 1,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "50255-1771220335549",
+      "name": "[CD] Android AppCenter Distribute",
+      "definitionId": "50255",
+      "source": "ado",
+      "cardType": "standard"
+    },
+    {
+      "id": "50255-1771220349649",
+      "name": "[CD] Android AppCenter Distribute",
+      "definitionId": "50255",
+      "source": "ado",
+      "cardType": "efficiency"
+    },
+    {
+      "id": "59514-1776834833321",
+      "name": "Android SNap",
+      "definitionId": "59514",
+      "source": "ado",
+      "cardType": "standard"
+    }
+  ],
+  "layouts": {
+    "lg": [
+      {
+        "i": "50436-1770542093240",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771138890520",
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771139167173",
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220267754",
+        "x": 0,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771040964374",
+        "x": 1,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771041086423",
+        "x": 2,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220242624",
+        "x": 0,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220335549",
+        "x": 1,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "57811-1769954307930",
+        "x": 2,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65011-1769954157528",
+        "x": 0,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220349649",
+        "x": 1,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64401-1769954083219",
+        "x": 2,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64378-1769953928736",
+        "x": 0,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62896-1769954271433",
+        "x": 1,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62255-1769954182611",
+        "x": 2,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1769954247233",
+        "x": 0,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62737-1769954286031",
+        "x": 1,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59515-1769954258948",
+        "x": 2,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65905-1769954169057",
+        "x": 0,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64518-1769954198273",
+        "x": 1,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1776834833321",
+        "x": 2,
+        "y": 84,
+        "w": 1,
+        "h": 12
+      }
+    ],
+    "md": [
+      {
+        "i": "64378-1769953928736",
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64401-1769954083219",
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65011-1769954157528",
+        "x": 0,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65905-1769954169057",
+        "x": 1,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62255-1769954182611",
+        "x": 0,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64518-1769954198273",
+        "x": 1,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1769954247233",
+        "x": 0,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59515-1769954258948",
+        "x": 1,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62896-1769954271433",
+        "x": 0,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62737-1769954286031",
+        "x": 1,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "57811-1769954307930",
+        "x": 0,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50436-1770542093240",
+        "x": 1,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771040964374",
+        "x": 0,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771041086423",
+        "x": 1,
+        "y": 84,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771138890520",
+        "x": 1,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771139167173",
+        "x": 0,
+        "y": 84,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220242624",
+        "x": 1,
+        "y": 96,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220267754",
+        "x": 0,
+        "y": 96,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220335549",
+        "x": 1,
+        "y": 108,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220349649",
+        "x": 0,
+        "y": 108,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1776834833321",
+        "x": 0,
+        "y": 120,
+        "w": 1,
+        "h": 12
+      }
+    ],
+    "sm": [
+      {
+        "i": "64378-1769953928736",
+        "x": 0,
+        "y": 12,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64401-1769954083219",
+        "x": 0,
+        "y": 24,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65011-1769954157528",
+        "x": 0,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65905-1769954169057",
+        "x": 0,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62255-1769954182611",
+        "x": 0,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64518-1769954198273",
+        "x": 0,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1769954247233",
+        "x": 0,
+        "y": 84,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59515-1769954258948",
+        "x": 0,
+        "y": 96,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62896-1769954271433",
+        "x": 0,
+        "y": 108,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62737-1769954286031",
+        "x": 0,
+        "y": 120,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "57811-1769954307930",
+        "x": 0,
+        "y": 132,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50436-1770542093240",
+        "x": 0,
+        "y": 144,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771040964374",
+        "x": 0,
+        "y": 156,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771041086423",
+        "x": 0,
+        "y": 168,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771138890520",
+        "x": 0,
+        "y": 180,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771139167173",
+        "x": 0,
+        "y": 192,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220242624",
+        "x": 0,
+        "y": 204,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50207-1771220267754",
+        "x": 0,
+        "y": 216,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220335549",
+        "x": 0,
+        "y": 228,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50255-1771220349649",
+        "x": 0,
+        "y": 240,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1776834833321",
+        "x": 0,
+        "y": 252,
+        "w": 1,
+        "h": 12
+      }
+    ],
+    "xs": [
+      {
+        "i": "64378-1769953928736",
+        "x": 0,
+        "y": 42,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64401-1769954083219",
+        "x": 0,
+        "y": 56,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65011-1769954157528",
+        "x": 0,
+        "y": 70,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65905-1769954169057",
+        "x": 0,
+        "y": 84,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62255-1769954182611",
+        "x": 0,
+        "y": 98,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64518-1769954198273",
+        "x": 0,
+        "y": 112,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1769954247233",
+        "x": 0,
+        "y": 126,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59515-1769954258948",
+        "x": 0,
+        "y": 140,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62896-1769954271433",
+        "x": 0,
+        "y": 154,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62737-1769954286031",
+        "x": 0,
+        "y": 168,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "57811-1769954307930",
+        "x": 0,
+        "y": 182,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50436-1770542093240",
+        "x": 0,
+        "y": 194,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-build-validation.yml-1771040964374",
+        "x": 0,
+        "y": 266,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771041086423",
+        "x": 0,
+        "y": 290,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-build-validation.yml-1771138890520",
+        "x": 0,
+        "y": 302,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771139167173",
+        "x": 0,
+        "y": 314,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50207-1771220242624",
+        "x": 0,
+        "y": 350,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50207-1771220267754",
+        "x": 0,
+        "y": 362,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50255-1771220335549",
+        "x": 0,
+        "y": 374,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50255-1771220349649",
+        "x": 0,
+        "y": 386,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "59514-1776834833321",
+        "x": 0,
+        "y": 398,
+        "w": 1,
+        "h": 12
+      }
+    ],
+    "xxs": [
+      {
+        "i": "64378-1769953928736",
+        "x": 0,
+        "y": 36,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64401-1769954083219",
+        "x": 0,
+        "y": 48,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65011-1769954157528",
+        "x": 0,
+        "y": 60,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "65905-1769954169057",
+        "x": 0,
+        "y": 72,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62255-1769954182611",
+        "x": 0,
+        "y": 84,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "64518-1769954198273",
+        "x": 0,
+        "y": 96,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59514-1769954247233",
+        "x": 0,
+        "y": 108,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "59515-1769954258948",
+        "x": 0,
+        "y": 120,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62896-1769954271433",
+        "x": 0,
+        "y": 132,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "62737-1769954286031",
+        "x": 0,
+        "y": 144,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "57811-1769954307930",
+        "x": 0,
+        "y": 156,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "50436-1770542093240",
+        "x": 0,
+        "y": 168,
+        "w": 1,
+        "h": 12,
+        "moved": false,
+        "static": false
+      },
+      {
+        "i": "ios-build-validation.yml-1771040964374",
+        "x": 0,
+        "y": 240,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771041086423",
+        "x": 0,
+        "y": 264,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-build-validation.yml-1771138890520",
+        "x": 0,
+        "y": 276,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "ios-maestro-pr-test.yml-1771139167173",
+        "x": 0,
+        "y": 288,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50207-1771220242624",
+        "x": 0,
+        "y": 324,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50207-1771220267754",
+        "x": 0,
+        "y": 336,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50255-1771220335549",
+        "x": 0,
+        "y": 348,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "50255-1771220349649",
+        "x": 0,
+        "y": 360,
+        "w": 1,
+        "h": 12
+      },
+      {
+        "i": "59514-1776834833321",
+        "x": 0,
+        "y": 372,
+        "w": 1,
+        "h": 12
+      }
+    ]
+  },
+  "alertCooldowns": {}
+}

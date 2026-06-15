@@ -1,0 +1,22 @@
+{
+  "name": "azure-pipeline-dashboard-local",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "npm run install-all",
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client && rm -rf server/public && mkdir -p server/public && cp -r client/dist/* server/public/",
+    "start": "npm start --prefix server"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "concurrently": "^9.2.1"
+  }
+}

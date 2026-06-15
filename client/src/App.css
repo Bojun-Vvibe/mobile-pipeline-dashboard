@@ -1,0 +1,243 @@
+#root {
+  width: 100%;
+  max-width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0 7.5rem 1.75rem;
+  overflow: hidden;
+}
+
+@media (max-width: 1600px) {
+  #root {
+    padding: 0 3rem 1.5rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  #root {
+    padding: 0 1.5rem 1.5rem;
+  }
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes effCardFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.metric-section-title {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #e2e8f0;
+}
+
+.app-header-right {
+  display: none; /* Deprecated in favor of flex order */
+}
+
+.merge-queue-header-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.merge-queue-group-label {
+  display: flex;
+  align-items: center;
+  color: #94a3b8;
+  margin-right: -0.25rem;
+}
+
+@media (max-width: 1400px) {
+  .merge-queue-group-label {
+    display: none;
+  }
+}
+
+.merge-queue-compact {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  text-decoration: none;
+  color: #e2e8f0;
+  transition: all 0.2s;
+}
+
+.merge-queue-compact:hover {
+  border-color: #64748b;
+  background: #253347;
+}
+
+.merge-queue-icon-title {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  color: #fff;
+}
+
+.merge-queue-compact-stats {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #cbd5e1;
+}
+
+.compact-stat {
+  font-size: 0.75rem;
+}
+
+.compact-sep {
+  color: #475569;
+  font-size: 0.7rem;
+}
+
+.merge-queue-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  transform: translateY(-1px);
+}
+
+.dot-queued {
+  background-color: #facc15;
+  box-shadow: 0 0 4px rgba(250, 204, 21, 0.4);
+}
+
+.dot-ok {
+  background-color: #4ade80;
+  box-shadow: 0 0 4px rgba(74, 222, 128, 0.4);
+}
+
+.dot-error {
+  background-color: #f87171;
+  box-shadow: 0 0 4px rgba(248, 113, 113, 0.4);
+}
+
+.dot-loading {
+  background-color: #60a5fa;
+  box-shadow: 0 0 4px rgba(96, 165, 250, 0.4);
+}
+
+.metric-section-title {
+  opacity: 0.8;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.metric-section-title + .metric-row {
+  margin-top: 0.05rem;
+}
+
+.metric-section-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+}
+
+.metric-section-dot-completed {
+  background-color: #22c55e;
+  box-shadow: 0 0 6px rgba(34, 197, 94, 0.9);
+}
+
+.metric-section-dot-realtime {
+  background-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.9);
+}
+
+.app-loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #94a3b8;
+}
+
+.app-loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-left-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+.app-loading-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Tooltip for Efficiency Chart */
+.chart-point-group {
+  cursor: pointer;
+}
+
+.chart-point-group:hover .point-tooltip-container {
+  opacity: 1 !important;
+  transition: opacity 0.1s ease-in-out;
+}
+
+/* Ensure hit area is responsive */
+.chart-point-group:hover rect[fill="transparent"] {
+  fill: rgba(255, 255, 255, 0.05);
+}
