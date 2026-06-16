@@ -5,7 +5,6 @@ import { toPng } from 'html-to-image'
 import 'react-grid-layout/css/styles.css'
 import 'react-resizable/css/styles.css'
 import './App.css'
-import copilotLogo from './assets/copilot-icon.png'
 
 const ENABLE_STAGE_BREAKDOWN = false
 const ENABLE_CLIENT_ALERTS = false // Alerts are now handled by the server scheduler
@@ -1767,6 +1766,8 @@ function saveToStorage<T>(key: string, value: T) {
 
 function App() {
   const [isAdmin, setIsAdmin] = useState(false)
+  // Demo build (VITE_DEMO=true): show a one-time notice that all data is mock.
+  const [showDemoNotice, setShowDemoNotice] = useState(() => import.meta.env.VITE_DEMO === 'true')
   const [userEmail, setUserEmail] = useState<string>('')
   const [showAdminModal, setShowAdminModal] = useState(false)
   const [adminModalClosing, setAdminModalClosing] = useState(false)
@@ -4049,13 +4050,66 @@ function App() {
 
   return (
     <div className="app-shell">
+      {showDemoNotice && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="demo-notice-title"
+          onClick={() => setShowDemoNotice(false)}
+          style={{
+            position: 'fixed', inset: 0, zIndex: 10000,
+            background: 'rgba(0,0,0,0.55)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            padding: '1rem',
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              maxWidth: 440, width: '100%',
+              background: 'var(--surface, #1e1e1e)', color: 'var(--text, #f5f5f5)',
+              borderRadius: 12, padding: '1.75rem',
+              boxShadow: '0 20px 60px rgba(0,0,0,0.5)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              fontFamily: 'inherit',
+            }}
+          >
+            <h2 id="demo-notice-title" style={{ margin: '0 0 0.75rem', fontSize: '1.25rem', fontWeight: 600 }}>
+              Demo Mode
+            </h2>
+            <p style={{ margin: '0 0 1.25rem', lineHeight: 1.6, fontSize: '0.95rem', opacity: 0.9 }}>
+              This is a public demo. <strong>All data shown here is mock data</strong> — pipelines,
+              metrics, queues, owners and alerts are synthetic and do not reflect any real systems.
+            </p>
+            <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+              <button
+                onClick={() => setShowDemoNotice(false)}
+                autoFocus
+                style={{
+                  background: '#3b82f6', color: '#fff', border: 'none',
+                  borderRadius: 8, padding: '0.55rem 1.25rem',
+                  fontSize: '0.95rem', fontWeight: 600, cursor: 'pointer',
+                }}
+              >
+                Got it
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
       <header className="app-header" style={{ flexDirection: 'column', alignItems: 'stretch' }}>
         {/* Row 1: Title on left, Merge Queues + Actions on right */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', gap: '1rem' }}>
           <div className="app-title" style={{ minWidth: '200px', flexShrink: 1, overflow: 'hidden' }}>
             <div className="app-title-main" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-              <img src={copilotLogo} alt="Copilot" className="app-title-logo" style={{ flexShrink: 0 }} />
-              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>Copilot Mobile Pipelines</span>
+              <svg className="app-title-logo" viewBox="0 0 24 24" fill="none" style={{ flexShrink: 0 }} aria-label="Mobile Pipelines" role="img">
+                <rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#3b82f6" />
+                <circle cx="7" cy="7" r="2" fill="#fff" />
+                <circle cx="7" cy="17" r="2" fill="#fff" />
+                <circle cx="17" cy="12" r="2" fill="#fff" />
+                <path d="M7 9v6M9 7h4a2 2 0 0 1 2 2v1M9 17h4a2 2 0 0 0 2-2v-1" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" />
+              </svg>
+              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>Mobile Pipelines</span>
             </div>
           </div>
 
